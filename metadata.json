@@ -1,0 +1,6 @@
+{
+  "name": "Love Guru",
+  "description": "Serialized Tanglish relationship stories, Kollywood-coded wisdom, and interactive scenario quiz from Sri Sai'yaanandhaa Swamiji Avargal (@walter_vellachaamy).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
