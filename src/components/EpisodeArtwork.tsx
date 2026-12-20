@@ -9,6 +9,7 @@ interface EpisodeArtworkProps {
   tamilTag?: string;
   bgmVibe?: string;
   compact?: boolean;
+  showTitle?: boolean;
 }
 
 const MOOD_PALETTES: Record<
@@ -53,6 +54,7 @@ export const EpisodeArtwork: React.FC<EpisodeArtworkProps> = ({
   tamilTag,
   bgmVibe,
   compact = false,
+  showTitle = true,
 }) => {
   const palette = MOOD_PALETTES[mood];
   const epCode = number === 11 ? 'XI' : number.toString().padStart(2, '0');
@@ -172,7 +174,7 @@ export const EpisodeArtwork: React.FC<EpisodeArtworkProps> = ({
         )}
       </div>
 
-      <div
+      {showTitle && <div
         className={`relative z-10 flex items-end justify-between gap-4 ${
           compact ? 'p-4 pt-0' : 'p-6 sm:p-7 pt-0'
         }`}
@@ -202,7 +204,7 @@ export const EpisodeArtwork: React.FC<EpisodeArtworkProps> = ({
         >
           #{epCode}
         </span>
-      </div>
+      </div>}
     </div>
   );
 };

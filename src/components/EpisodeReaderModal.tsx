@@ -299,6 +299,7 @@ export const EpisodeReaderModal: React.FC<EpisodeReaderModalProps> = ({
                 title={episode.title}
                 tamilTag={episode.tamilTag}
                 bgmVibe={episode.bgmVibe}
+                showTitle={false}
               />
             </div>
 
