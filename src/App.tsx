@@ -609,6 +609,7 @@ export function App() {
                               tamilTag={ep.tamilTag}
                               bgmVibe={ep.bgmVibe}
                               compact
+                              showTitle={false}
                             />
                           </button>
 

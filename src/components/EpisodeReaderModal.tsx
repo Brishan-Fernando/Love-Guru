@@ -291,7 +291,7 @@ export const EpisodeReaderModal: React.FC<EpisodeReaderModalProps> = ({
               </p>
             </header>
 
-            <div className="aspect-[16/9] w-full rounded-xl overflow-hidden border border-[#DFCEA2] mb-6">
+            <div className="h-24 sm:h-28 w-full rounded-xl overflow-hidden border border-[#DFCEA2] mb-6">
               <EpisodeArtwork
                 mood={episode.mood}
                 season={episode.season}
@@ -299,6 +299,7 @@ export const EpisodeReaderModal: React.FC<EpisodeReaderModalProps> = ({
                 title={episode.title}
                 tamilTag={episode.tamilTag}
                 bgmVibe={episode.bgmVibe}
+                compact
                 showTitle={false}
               />
             </div>
