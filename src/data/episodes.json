@@ -14,12 +14,27 @@
     "bgmTitle": "Kadhal Kasukuthaiyya",
     "bgmVibe": "Satirical Vijay Pink-Shirt Swag",
     "audioSrc": "/assets/aistudio/Kadhal-Kasukuthaiya-MassTamilan.io_2907d1ca.mp3",
-    "tags": ["arranged-marriage", "satire", "tanglish"],
+    "tags": ["arranged-marriage", "satire", "tanglish", "friendship-day"],
     "featured": false,
+    "sourceLabel": "Media (26) — Friendship Day / Swamiji Satire",
+    "personaVoice": "Sri Sai'yaanandhaa Swamiji Avargal (mock-reverent elder/godman)",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Preaches 'Arranged Marriage Supremacy' while simultaneously celebrating Friendship Day with 'kuzhandhaigale' and later championing personal autonomy."
+      ],
+      "blindSpots": [
+        "Treats marriage and divorce purely as a blame-routing exercise rather than mutual partnership or family dynamics."
+      ],
+      "audienceRisk": "Low (clearly framed as dark meme satire, though topical divorce jokes can feel insensitive)."
+    },
     "tanglishNotes": [
       {
         "term": "Jayam Ravi Undaagattum",
         "meaning": "Topical pun blessing riffing on celebrity divorce headlines—pure dark Swamiji comedy."
+      },
+      {
+        "term": "Kuzhandhaigale",
+        "meaning": "Patronizing/affectionate 'children' sign-off used to keep the Guru-disciple power dynamic playful."
       },
       {
         "term": "Bend kalandurum",
@@ -29,7 +44,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Vanakkam Chellangala. Today the Swamiji is dispensing peak financial and emotional risk management. Everyone on Instagram wants an aesthetic love marriage with matching pre-wedding reels in Pondicherry. Fine. Beautiful. Until the first real fight over whose family is hosting Diwali."
+        "text": "Vanakkam Chellangala—and Happy Friendship Day, kuzhandhaigale. Today Sri Sai'yaanandhaa Swamiji Avargal is dispensing peak financial and emotional risk management. Everyone on Instagram wants an aesthetic love marriage with matching pre-wedding reels in Pondicherry. Fine. Beautiful. Until the first real fight over whose family is hosting Diwali."
       },
       {
         "type": "heading",
@@ -66,6 +81,17 @@
     "audioSrc": "/assets/aistudio/Pennala-Pennala-Oothapoo-MassTamilan.com_a977d111.mp3",
     "tags": ["maturity", "dating-advice", "tanglish"],
     "featured": false,
+    "sourceLabel": "Media (25) — Personal Experience L-O-V-E Advice",
+    "personaVoice": "Self-proclaimed field researcher",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Frames 'personal experience' as universal advice despite later admitting the Guru himself is single."
+      ],
+      "blindSpots": [
+        "Equates older age automatically with emotional maturity and overlooks power/life-stage imbalances."
+      ],
+      "audienceRisk": "Low-to-moderate (harmless as a rule of thumb for adults, oversimplified if applied to big age gaps)."
+    },
     "tanglishNotes": [
       {
         "term": "Vazhukkai mattum illai, vazhkaiyum smooth",
@@ -110,18 +136,33 @@
     "bgmTitle": "Kadhal Kasukuthaiyya",
     "bgmVibe": "Reality Check Mode",
     "audioSrc": "/assets/aistudio/Kadhal-Kasukuthaiya-MassTamilan.io_2907d1ca.mp3",
-    "tags": ["kollywood", "red-flags", "lyrics"],
+    "tags": ["kollywood", "red-flags", "lyrics", "self-aware-bias"],
     "featured": false,
+    "sourceLabel": "Media (22) — Chinna Advice / Lyric Audit",
+    "personaVoice": "Cinema-literate skeptic with a confessional PS",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Critiques poetic exaggeration while confessing in the PS that the very same film deeply affected the Guru."
+      ],
+      "blindSpots": [
+        "Reads classic film hyperbole strictly as relationship deception rather than period melodrama."
+      ],
+      "audienceRisk": "Low (strong media-literacy angle)."
+    },
     "tanglishNotes": [
       {
         "term": "Kandukondain Kandukondain",
-        "meaning": "Classic 2000 Tamil romance film where the hero poetically compares Aishwarya Rai to Tabu’s feet."
+        "meaning": "Classic 2000 Tamil romance film where the hero poetically compares Aishwarya Rai to Tabu's feet."
+      },
+      {
+        "term": "Butterflies ku aasapattu yemaraadheenga",
+        "meaning": "Don't get fooled just because poetic lines give you an initial rush."
       }
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "Cinema has spoiled an entire generation’s calibration for romance. Let us pause and audit a famous poetic flex from Kandukondain Kandukondain, where the hero casually says even Aishwarya Rai is only equal to Tabu’s feet."
+        "text": "Cinema has spoiled an entire generation's calibration for romance. Let us pause and audit a famous poetic flex from Kandukondain Kandukondain, where the hero casually says even Aishwarya Rai is only equal to Tabu's feet."
       },
       {
         "type": "heading",
@@ -133,7 +174,7 @@
       },
       {
         "type": "quote",
-        "text": "Do not hand over your heart just because someone speaks like a Vairamuthu stanza. Watch how they behave when the background score stops."
+        "text": "Do not hand over your heart just because someone speaks like a Vairamuthu stanza. Watch how they behave when the background score stops. (PS: Even Guruvuku indha padam romba affect panna onnu—stay safe, sedaa's.)"
       }
     ]
   },
@@ -154,6 +195,17 @@
     "audioSrc": "/assets/aistudio/Mudhal-Nee-Mudivum-Nee-Title-Track-MassTamilan.io_d2c53b37.mp3",
     "tags": ["one-sided-love", "consent", "idhayam-murali"],
     "featured": false,
+    "sourceLabel": "Media (23) & (24) — EP:4 Enna Chellangala",
+    "personaVoice": "Direct roast + consent-minded mentor",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Urges one-sided lovers to confess directly, yet later models silent office admiration and corridor validation in EP:12–13."
+      ],
+      "blindSpots": [
+        "Underestimates workplace or social power dynamics when confessing to a colleague or acquaintance."
+      ],
+      "audienceRisk": "Low (explicitly affirms the other person's right to decide and says not to assume friendship is permanently ruined)."
+    },
     "tanglishNotes": [
       {
         "term": "Idhayam Murali",
@@ -179,7 +231,7 @@
       },
       {
         "type": "paragraph",
-        "text": "Walk up like an adult and express what you feel clearly. And here is the Swamiji’s golden rule that separates real love from cinema toxicity:"
+        "text": "Walk up like an adult and express what you feel clearly. And here is the Swamiji's golden rule that separates real love from cinema toxicity:"
       },
       {
         "type": "quote",
@@ -202,18 +254,33 @@
     "bgmTitle": "Thagadunna",
     "bgmVibe": "Serious Elder-Brother Stand",
     "audioSrc": "/assets/aistudio/Thagadunna_bbbe2612.mp3",
-    "tags": ["respect", "breakup-ethics", "anti-toxicity"],
+    "tags": ["respect", "breakup-ethics", "anti-toxicity", "2025-opener"],
     "featured": false,
+    "sourceLabel": "Media (21) — EP:5 (2025 Oda First Episode)",
+    "personaVoice": "Moral guardian / anti-gossip elder brother",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Critiques teen maturity at 16–17 while framing the episode as a solemn moral lesson about teenage rumor-mongering."
+      ],
+      "blindSpots": [
+        "Conflates unverified gossip (Girl 1) with a breached private relationship (Girl 2) under one broad 'character assassination' frame."
+      ],
+      "audienceRisk": "Low (strong ethical stance against slut-shaming and non-consensual sharing)."
+    },
     "tanglishNotes": [
       {
         "term": "Chellangala",
         "meaning": "Affectionate Tamil term (\"dear ones\") Swamiji uses when addressing followers seriously."
+      },
+      {
+        "term": "2025 Oda First Episode",
+        "meaning": "Marks the start of the new year's stories with a heavier ethical tone."
       }
     ],
     "content": [
       {
         "type": "paragraph",
-        "text": "No jokes today, Chellangala. This week I heard about two young girls being dragged through character assassination—ugly words like \"Item\" and \"Slut\" thrown around—just because some guy decided to boast to his circle about private moments."
+        "text": "No jokes today, Chellangala—2025's first episode starts with a reality check. This week I heard about two young girls being dragged through character assassination—ugly words like \"Item\" and \"Slut\" thrown around—one from unverified rumor, the other because someone leaked private trust."
       },
       {
         "type": "heading",
@@ -225,11 +292,11 @@
       },
       {
         "type": "quote",
-        "text": "REAL MEN will never kiss, tell, or destroy someone’s name after parting ways. Let go gracefully, without curses and without leaking private trust."
+        "text": "REAL MEN will never kiss, tell, or destroy someone's name after parting ways. Let go gracefully, without curses and without leaking private trust."
       },
       {
         "type": "paragraph",
-        "text": "Breakups hurt, yes. You are allowed to cry, block, and heal. You are never allowed to ruin someone’s peace just because your ego got bruised."
+        "text": "Breakups hurt, yes. You are allowed to cry, block, and heal. You are never allowed to ruin someone's peace just because your ego got bruised."
       }
     ]
   },
@@ -238,7 +305,7 @@
     "number": 6,
     "season": 1,
     "slug": "valentines-day-special-selavu-micham",
-    "title": "EP:6 — Valentine’s Day Special",
+    "title": "EP:6 — Valentine's Day Special",
     "subtitle": "Advice kudukura Guruve single thaan—and my wallet is thriving",
     "tamilTag": "செலவு மிச்சம்",
     "excerpt": "Roasting cringe \"Baby, Paapa, Pattukutty\" nicknames while celebrating the elite financial discipline of February 14th singlehood.",
@@ -250,6 +317,17 @@
     "audioSrc": "/assets/aistudio/Pennala-Pennala-Oothapoo-MassTamilan.com_a977d111.mp3",
     "tags": ["valentines-day", "single-life", "comedy"],
     "featured": false,
+    "sourceLabel": "Media (19) — EP:6 Valentine's Day Special",
+    "personaVoice": "Self-deprecating single commentator",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Mocks Valentine's Day as a waste of money, then immediately pivots to encouraging listeners to confess their love anyway."
+      ],
+      "blindSpots": [
+        "Uses 'Every dog has its day' phrasing that reads as dated/cliché in English translation."
+      ],
+      "audienceRisk": "Low (playful seasonal roast)."
+    },
     "tanglishNotes": [
       {
         "term": "Advice kudukura Guruve single thaan",
@@ -275,7 +353,7 @@
       },
       {
         "type": "quote",
-        "text": "Being single on Valentine’s Day is not a tragedy; it is high-yield savings with uninterrupted sleep."
+        "text": "Being single on Valentine's Day is not a tragedy; it is high-yield savings with uninterrupted sleep—though if you genuinely love someone, still speak up."
       }
     ]
   },
@@ -296,6 +374,17 @@
     "audioSrc": "/assets/aistudio/Kadhal-Kasukuthaiya-MassTamilan.io_2907d1ca.mp3",
     "tags": ["youth", "csk-rcb", "reality-check"],
     "featured": false,
+    "sourceLabel": "Media (16) & (17) — EP:7 Anti-Teen Marriage PSA",
+    "personaVoice": "Legal-minded meme big brother",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Uses #MaturityMukkiyam to tell teens to wait until 30+, then adds a PS telling them to approach 'nalla ponnunga' carefully."
+      ],
+      "blindSpots": [
+        "Frames adulthood milestones (marriage, kids, IPL debates) as mutually exclusive rather than contextual."
+      ],
+      "audienceRisk": "Low (clear age-of-majority warning)."
+    },
     "tanglishNotes": [
       {
         "term": "18 ku keezha adhu Child ra",
@@ -340,12 +429,27 @@
     "bgmTitle": "Pennalla Pennalla",
     "bgmVibe": "Vintage Rajini Freedom",
     "audioSrc": "/assets/aistudio/Pennala-Pennala-Oothapoo-MassTamilan.com_a977d111.mp3",
-    "tags": ["living-freely", "chennai", "observation"],
+    "tags": ["living-freely", "chennai", "observation", "mirror-meme"],
     "featured": false,
+    "sourceLabel": "Media (12) & (18) — EP:8 Bus Observation + Mirror Meme",
+    "personaVoice": "Street-level observer",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Champions total freedom from judgmental crowds here, while earlier episodes lean heavily on 'what society/relatives say' dynamics."
+      ],
+      "blindSpots": [
+        "Treats public-transit comfort boundaries as purely a moral-policing issue."
+      ],
+      "audienceRisk": "Low."
+    },
     "tanglishNotes": [
       {
         "term": "Cycle gap",
         "meaning": "Squeezing a tiny bit of joy or breathing room inside chaotic city traffic."
+      },
+      {
+        "term": "Thoothukudi uppu",
+        "meaning": "Paired meme reference: raw truth/flavor hits only if you actually apply it."
       }
     ],
     "content": [
@@ -384,6 +488,17 @@
     "audioSrc": "/assets/aistudio/Mudhal-Nee-Mudivum-Nee-Title-Track-MassTamilan.io_d2c53b37.mp3",
     "tags": ["ldr", "trust", "communication"],
     "featured": false,
+    "sourceLabel": "Media (14) — EP:9 Long Distance Kadhal",
+    "personaVoice": "Candid relationship realist",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Balances harsh 'kashtapada pudikkadhavan kadhal panna koodadhu' fatalism with a softer 'trust only' takeaway."
+      ],
+      "blindSpots": [
+        "Assumes dry texting is mainly a test of endurance rather than a signal to renegotiate expectations."
+      ],
+      "audienceRisk": "Low."
+    },
     "tanglishNotes": [
       {
         "term": "Aah / Hmm",
@@ -426,6 +541,17 @@
     "audioSrc": "/assets/aistudio/Thagadunna_bbbe2612.mp3",
     "tags": ["burnout", "authenticity", "exit-story"],
     "featured": false,
+    "sourceLabel": "Media (15) — EP:10 Yes, I Quit (2020–2025)",
+    "personaVoice": "Melodramatic martyr-exit turned sincere farewell",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Announces a permanent-sounding deactivation ('Yes, I Quit') and welcomes unfollows, only to return in EP:XI."
+      ],
+      "blindSpots": [
+        "Frames personal burnout largely as 'being too good' rather than setting earlier online boundaries."
+      ],
+      "audienceRisk": "Low (meta-narrative exit trope)."
+    },
     "tanglishNotes": [
       {
         "term": "Sirichadha vida seerazhinjadhu thaan jaasthi",
@@ -476,10 +602,21 @@
     "audioSrc": "/assets/aistudio/Pennala-Pennala-Oothapoo-MassTamilan.com_a977d111.mp3",
     "tags": ["comeback", "boundaries", "exes"],
     "featured": false,
+    "sourceLabel": "Media (13) — EP:XI Comeback",
+    "personaVoice": "Returning icon with a sharp boundary",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Treats the 'Quit' in EP:10 as reversible lore, while asking in a caption if exes can ever be friends."
+      ],
+      "blindSpots": [
+        "Rigidly separates friendship and romance, ignoring healthy slow-burn or post-closure friendships."
+      ],
+      "audienceRisk": "Low."
+    },
     "tanglishNotes": [
       {
         "term": "Orey Missings of India",
-        "meaning": "Playful brag that everyone across India was missing Swamiji’s stories."
+        "meaning": "Playful brag that everyone across India was missing Swamiji's stories."
       },
       {
         "term": "Friend-ah Lover-ah paakkadha",
@@ -489,7 +626,7 @@
     "content": [
       {
         "type": "paragraph",
-        "text": "Heard there were \"Orey Missings of India\" across the timelines, so Sri Sai’yaanandhaa Swamiji Avargal has reopened the Ashram doors. And since you all missed strict clarity, let us start with zero confusion."
+        "text": "Heard there were \"Orey Missings of India\" across the timelines, so Sri Sai'yaanandhaa Swamiji Avargal has reopened the Ashram doors. And since you all missed strict clarity, let us start with zero confusion."
       },
       {
         "type": "heading",
@@ -522,10 +659,25 @@
     "audioSrc": "/assets/aistudio/Mudhal-Nee-Mudivum-Nee-Title-Track-MassTamilan.io_d2c53b37.mp3",
     "tags": ["office-crush", "intern-arc", "zishya-council"],
     "featured": false,
+    "sourceLabel": "Media (11) — EP:12 Office Crush",
+    "personaVoice": "Lovestruck Guru breaking his own detachment",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Directly contradicts the Guru's 'single & detached' brand by turning his audience into a gift-shopping committee for an intern crush."
+      ],
+      "blindSpots": [
+        "Frames workplace staring/mirror reflections as harmless fandom without noting HR/comfort boundaries."
+      ],
+      "audienceRisk": "Low-to-moderate (keep framing lighthearted and respectful of workplace boundaries)."
+    },
     "tanglishNotes": [
       {
         "term": "My Sishya's Anni",
-        "meaning": "Playfully calling his crush his disciples’ future sister-in-law while asking them for gift ideas."
+        "meaning": "Playfully calling his crush his disciples' future sister-in-law while asking them for gift ideas."
+      },
+      {
+        "term": "Sittu kuruvi legiyam",
+        "meaning": "Reply-overlay joke referencing traditional herbal tonics for stamina/hype."
       }
     ],
     "content": [
@@ -539,7 +691,7 @@
       },
       {
         "type": "paragraph",
-        "text": "She joined our floor as an intern. Nothing cinematic—just catching her reflection in the glass partition while pretending to read Jira tickets, and wondering how someone’s laugh makes a fluorescent office look warm."
+        "text": "She joined our floor as an intern. Nothing cinematic—just catching her reflection in the glass partition while pretending to read Jira tickets, and wondering how someone's laugh makes a fluorescent office look warm."
       },
       {
         "type": "paragraph",
@@ -568,6 +720,17 @@
     "audioSrc": "/assets/aistudio/Mudhal-Nee-Mudivum-Nee-Title-Track-MassTamilan.io_d2c53b37.mp3",
     "tags": ["oru-thalai-raagam", "office-crush", "tanglish"],
     "featured": true,
+    "sourceLabel": "Media (10) — EP:13 Oru Thalai Raagam",
+    "personaVoice": "Vulnerable hero-complex narrator",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Shows the Guru's own 'delulu' hero projection after a single polite goodbye, echoing the exact pattern he roasted in EP:4."
+      ],
+      "blindSpots": [
+        "Treats basic courtesy ('Bye') as proof of mutual romantic interest."
+      ],
+      "audienceRisk": "Low (relatable, self-aware comedy)."
+    },
     "tanglishNotes": [
       {
         "term": "Oru Thalai Raagam",
@@ -626,10 +789,21 @@
     "audioSrc": "/assets/aistudio/Thagadunna_bbbe2612.mp3",
     "tags": ["finale", "closure", "gratitude"],
     "featured": false,
+    "sourceLabel": "Media (9) — Finale / TBC",
+    "personaVoice": "Closing-credits narrator with meta-copyright humor",
+    "criticalEvaluation": {
+      "contradictions": [
+        "Claims 'no more spamming personal chapters' while archiving the entire six-month arc as the site's finale."
+      ],
+      "blindSpots": [
+        "Idealizes a brief/unconfirmed connection as 'invisible angel energy' for closure."
+      ],
+      "audienceRisk": "Low."
+    },
     "tanglishNotes": [
       {
         "term": "Avlo thaan drama finished",
-        "meaning": "That’s a wrap on the personal saga—closing the curtain calmly."
+        "meaning": "That's a wrap on the personal saga—closing the curtain calmly."
       },
       {
         "term": "Kannukke theriyaatha oru angel",
